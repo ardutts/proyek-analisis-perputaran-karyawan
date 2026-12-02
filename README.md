@@ -1,4 +1,4 @@
-# 📊 Analisis Perputaran Karyawan — Proyek Data Analytics
+# 📊 Data Analysis Perputaran Karyawan — Proyek Data Analytics
 
 > **👤 Nama:** [Aryaduta Satria]
 > **📅 Tanggal Penyelesaian:** 2 Desember 2026
