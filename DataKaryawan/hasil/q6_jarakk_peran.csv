@@ -1,10 +1,10 @@
-peran_pekerjaan;rata_jarak_dari_rumah_km;yang_mengundurkan_diri
-Laboratory Technician;94.093;62
-Sales Executive;96.595;57
-Research Scientist;90.137;47
-Sales Representative;86.627;33
-Human Resources;81.731;12
-Manufacturing Director;94.828;10
-Healthcare Representative;97.863;9
-Manager;80.294;5
-Research Director;84.375;2
+peran_pekerjaan,rata_jarak_dari_rumah_km,yang_mengundurkan_diri
+Laboratory Technician,94.093,62
+Sales Executive,96.595,57
+Research Scientist,90.137,47
+Sales Representative,86.627,33
+Human Resources,81.731,12
+Manufacturing Director,94.828,10
+Healthcare Representative,97.863,9
+Manager,80.294,5
+Research Director,84.375,2
